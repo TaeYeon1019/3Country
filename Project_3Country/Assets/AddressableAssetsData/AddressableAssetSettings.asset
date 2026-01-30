@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: 72cf1611c3909ce42a113dbc8254562f
+  m_currentHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_BundleLocalCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_NonRecursiveBuilding: 1
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_ShaderBundleNaming: 0
+  m_ShaderBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: fcc2631e0ff916d4bba3a6e409c2c835
+  m_RemoteCatalogLoadPath:
+    m_Id: c1c843c59ab763441bcef773fedcef68
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: 018bcd8d0a0755049817e0320ac65548, type: 2}
+  - {fileID: 11400000, guid: 6217a37582d5fdd44b1557b668402659, type: 2}
+  m_BuildSettings:
+    m_CompileScriptsInVirtualMode: 0
+    m_CleanupStreamingAssetsAfterBuilds: 1
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: 69602ac75cbe5ad429062f73e3b9e296
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 31781c350a521734fbefa32c1dc02ee2
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 9f0d7dd3f5868e940823f635de65d8df
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: c1c843c59ab763441bcef773fedcef68
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+      - m_Id: f8813ae12d85b0e458e32707a90c7edf
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: fcc2631e0ff916d4bba3a6e409c2c835
+        m_Value: ServerData/[BuildTarget]
+    m_ProfileEntryNames:
+    - m_Id: 31781c350a521734fbefa32c1dc02ee2
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: 9f0d7dd3f5868e940823f635de65d8df
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: c1c843c59ab763441bcef773fedcef68
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: f8813ae12d85b0e458e32707a90c7edf
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    - m_Id: fcc2631e0ff916d4bba3a6e409c2c835
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: 1bf77699dbf82674480d3dc69504d638, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 3
+  m_DataBuilders:
+  - {fileID: 11400000, guid: becd3a49d8e7927499bf899ab3e36361, type: 2}
+  - {fileID: 11400000, guid: 276f7a581ce667141acea8bfc2c78fab, type: 2}
+  - {fileID: 11400000, guid: 21629d587afe7114d8f680244982b98a, type: 2}
+  - {fileID: 11400000, guid: 909d2c72ce24d70449b14451b5ecf794, type: 2}
+  m_ActiveProfileId: 69602ac75cbe5ad429062f73e3b9e296
+  m_HostingServicesManager:
+    m_HostingServiceInfos: []
+    m_Settings: {fileID: 11400000}
+    m_NextInstanceId: 0
+    m_RegisteredServiceTypeRefs: []
+    m_PingTimeoutInMilliseconds: 5000
